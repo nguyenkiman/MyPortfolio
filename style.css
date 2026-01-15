@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+  }
+  
+  header {
+    text-align: center;
+    padding-bottom: 20px;
+  }
+  
+  .avatar {
+    width: 120px;
+    border-radius: 50%;
+  }
+  
+  h1 {
+    margin: 10px 0 5px;
+  }
+  
+  h2 {
+    color: #555;
+    margin: 0;
+  }
+  
+  section {
+    margin-bottom: 20px;
+  }
+  
+  h3 {
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+  }
+  
+  ul {
+    padding-left: 20px;
+  }
+  
+  .job h4 {
+    margin-bottom: 5px;
+  }
